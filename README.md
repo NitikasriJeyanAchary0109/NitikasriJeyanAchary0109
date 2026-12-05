@@ -46,7 +46,7 @@ public record Engineer(
 I am an AI & Data Science undergraduate who bridges the gap between mathematical models and practical software engineering. While my degree focuses on data and intelligent systems, my engineering heart belongs to **Java, resilient backend architectures, and production-minded systems.**
 
 - 🌐 **Campus Network Observability**: Architecting configuration drift detection, hierarchical AST tree normalization, and safe, reversible CLI remediation for distributed network switches ([`campus-drift`](https://github.com/NitikasriJeyanAchary0109/campus-drift)).
-- 🛡️ **Edge IoT & Safety Systems**: Integrating Jetson-based computer vision PPE turnstiles, ESP32 biometric wearables, multi-gas telemetry grids, and 3D digital twins ([`mineos`](https://github.com/NitikasriJeyanAchary0109/mineos)).
+- 🛡️ **Edge IoT & Safety Systems**: Integrating Jetson-based computer vision PPE turnstiles, ESP32 biometric wearables, multi-gas telemetry grids, and 3D digital twins ([`M-SAFE`](https://github.com/NitikasriJeyanAchary0109/M-SAFE)).
 - 🧠 **Applied ML & Diagnostics**: Translating statistical datasets into predictive diagnostic engines with interactive Streamlit GUIs ([`air_quality_index`](https://github.com/NitikasriJeyanAchary0109/air_quality_index), [`student_stress_predictor`](https://github.com/NitikasriJeyanAchary0109/student_stress_predictor)).
 - ☕ **Deepening Enterprise Java**: Mastering Spring Boot 3, RESTful microservices, and object-oriented design patterns with robust testing ([`NextDoorHelp`](https://github.com/NitikasriJeyanAchary0109/NextDoorHelp)).
 
@@ -159,7 +159,7 @@ A selection of real systems engineered to solve concrete problems.
 
 ---
 
-#### 2. [MineOS](https://github.com/NitikasriJeyanAchary0109/mineos) — Real-Time Subterranean Mining Safety & Environmental OS
+#### 2. [M-SAFE](https://github.com/NitikasriJeyanAchary0109/M-SAFE) — Real-Time Subterranean Mining Safety & Environmental OS
 > *An industrial IoT, edge computer-vision, and digital twin operating system for subterranean worker safety.*
 
 - **Problem**: Manual turnstiles fail to catch missing PPE; toxic gases ($CH_4$, $CO$) build up unnoticed; and subterranean worker falls frequently go undetected due to poor shaft connectivity.
